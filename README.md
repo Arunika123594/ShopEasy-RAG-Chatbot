@@ -15,8 +15,10 @@ matches, it responds exactly: **Information not found.**
    ```
 
 3. Add ShopEasy's approved policy documents as `.txt` or `.md` files under
-   `policies/`. Subfolders are supported. No sample policy text is included:
-   only your supplied policy content should be used for customer answers.
+   `policies/`. Subfolders are supported. The included
+   `policies/demo_sample_policies.md` contains fictional test terms only; replace
+   or remove it and add approved company policies before answering real
+   customer queries.
 4. Start the chat interface:
 
    ```sh
